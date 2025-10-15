@@ -5,8 +5,9 @@ var cors = require('cors');
 
 var db = require('./config/db');
 
-var carRouter = require('./app/routers/cars');
-var indexRouter = require('./app/routers/index');
+// ✅ FIXED PATHS - removed '/app' prefix
+var carRouter = require('./routers/cars');
+var indexRouter = require('./routers/index');
 
 var app = express();
 
